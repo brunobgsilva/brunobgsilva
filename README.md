@@ -11,10 +11,10 @@ Aqui estão algumas das tecnologias com as quais trabalho ou estou estudando:
 
 | Área | Tecnologias |
 | :--- | :--- |
-| **Linguagens** | Python, JavaScript, TypeScript, HTML5, CSS3 |
-| **Frameworks / Libs** | React, Node.js, Express, Next.js |
-| **Bancos de Dados** | PostgreSQL, MongoDB, MySQL |
-| **Ferramentas / Outros** | Git, GitHub, Docker, APIs RESTful |
+| **Linguagens** | Python, JavaScript, Node, SQL, HTML5, CSS3 |
+| **Frameworks / Libs** | React, Node.js, Express, |
+| **Bancos de Dados** | PostgreSQL |
+| **Ferramentas / Outros** | Git, GitHub, APIs RESTful |
 
 ---
 
